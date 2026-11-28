@@ -62,7 +62,7 @@ public class Main {
     }
 
     private static void tampilMenu() {
-        System.out.println("\n===== MENU TOKOKU =====");
+        System.out.println("\n======== MENU ========");
         System.out.println("1. Lihat katalog");
         System.out.println("2. Tambah ke keranjang");
         System.out.println("3. Lihat keranjang");

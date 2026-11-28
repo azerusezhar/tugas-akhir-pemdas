@@ -130,7 +130,7 @@ public class Keranjang {
     }
 
     public void buatStruk() {
-        System.out.println("========== STRUK TOKOKU ==========");
+        System.out.println("============= STRUK =============");
         System.out.println("Pelanggan : " + pelanggan.getNama());
         System.out.println("Alamat    : " + pelanggan.getAlamat());
         System.out.println("----------------------------------");
